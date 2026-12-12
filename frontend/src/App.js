@@ -11,7 +11,6 @@ import LeaveHistry from './Employee/LeaveHistry';
 import LeaveBalance from './Employee/LeaveBalance';
 
 import AdminDashboard from './Admin/AdminDashboard';
-import LeaveApplications from './Admin/LeaveApplication';
 
 function App() {
   return (
