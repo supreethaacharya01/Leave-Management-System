@@ -39,7 +39,7 @@ export default function ApplyLeave() {
       const token = localStorage.getItem("userToken");
 
       const response = await axios.post(
-        "http://localhost:7002/api/leave/Apply",
+        "https://leave-management-backend-44ja.onrender.com/api/leave/Apply",
         leaveData,
         {
           headers: {

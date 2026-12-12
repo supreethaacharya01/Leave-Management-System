@@ -28,7 +28,7 @@ export default function LeaveHistry() {
         const token = localStorage.getItem("userToken");
 
         const response = await axios.get(
-          "http://localhost:7002/api/leave/History",
+          "https://leave-management-backend-44ja.onrender.com/api/leave/History",
           {
             headers: {
               "auth-token": token

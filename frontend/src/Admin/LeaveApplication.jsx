@@ -28,7 +28,7 @@ export default function LeaveApplications() {
       const token = localStorage.getItem("userToken");
 
       const response = await axios.get(
-        "http://localhost:7002/api/leave/All",
+        "https://leave-management-backend-44ja.onrender.com/api/leave/All",
         {
           headers: {
             "auth-token": token
@@ -53,7 +53,7 @@ export default function LeaveApplications() {
       const token = localStorage.getItem("userToken");
 
       await axios.put(
-        `http://localhost:7002/api/leave/UpdateStatus/${leaveId}`,
+        `https://leave-management-backend-44ja.onrender.com/api/leave/UpdateStatus/${leaveId}`,
         { status },
         {
           headers: {

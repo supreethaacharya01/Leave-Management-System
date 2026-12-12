@@ -27,7 +27,7 @@ export default function LeaveBalance() {
         const token = localStorage.getItem("userToken");
 
         const response = await axios.get(
-          "http://localhost:7002/api/leave/Balance",
+          "https://leave-management-backend-44ja.onrender.com/api/leave/Balance",
           {
             headers: {
               "auth-token": token

@@ -110,7 +110,7 @@ Start the backend:
 node index.js
 ```
 
-Backend local URL: `http://localhost:7002`
+Backend local URL: `https://leave-management-backend-44ja.onrender.com`
 
 ### Frontend setup
 
@@ -126,7 +126,7 @@ Frontend local URL: `http://localhost:3000`
 
 ## 6. API Details
 
-Base URL: `http://localhost:7002`
+Base URL: `https://leave-management-backend-44ja.onrender.com`
 
 | Method | Endpoint | Description |
 |---|---|---|

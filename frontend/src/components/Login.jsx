@@ -33,7 +33,7 @@ export default function Login() {
 
     try {
       const response = await axios.post(
-        "http://localhost:7002/api/user/Login",
+        "https://leave-management-backend-44ja.onrender.com/api/user/Login",
         loginData
       );
 
